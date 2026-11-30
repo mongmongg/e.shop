@@ -1,3 +1,4 @@
+
 # eshop - Online Shop
 
 ![JavaScript Logo](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=white)
@@ -20,6 +21,15 @@ Eshop is an online shopping platform designed for both customers and administrat
 <img width="448" height="330" alt="07" src="https://github.com/user-attachments/assets/bb5f28ed-c57e-49c6-b652-1186450a699b" />
 <img width="448" height="330" alt="08" src="https://github.com/user-attachments/assets/87202747-9f4a-441e-9104-32d8c38cd490" />
 <img width="448" height="330" alt="09" src="https://github.com/user-attachments/assets/bf9f4207-498f-40ae-885f-f6f6801bc756" />
+
+
+
+https://github.com/user-attachments/assets/8cbc905f-d505-4b37-a271-e231f7e9f91d
+
+
+https://github.com/user-attachments/assets/14031b29-9a63-4265-99d9-29a8a7609976
+
+
 
 
 Link for the website **https://eshop-anchithab.netlify.app/**
